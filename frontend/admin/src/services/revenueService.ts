@@ -34,7 +34,7 @@ export interface RevenueReportRow {
   generatedAt: string;
 }
 
-const base = `${CONFIG.API}/revenue`;
+const base = `/revenue`;
 
 export const revenueService = {
   async getMovieRevenue(params: {
