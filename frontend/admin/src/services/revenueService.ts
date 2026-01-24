@@ -1,5 +1,4 @@
 import httpClient from "@/configurations/httpClient";
-import { CONFIG } from "@/configurations/configuration";
 
 export interface MovieRevenue {
   id: string;
